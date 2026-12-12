@@ -325,6 +325,8 @@
       <button type="button" data-ir="oroRecepcion">Recepción de Oro y Piel</button>
       <button type="button" data-ir="oroOficina">Oficina de Oro y Piel</button>
       <button type="button" data-ir="oviedo" hidden>Oficina de Oviedo</button>
+      <button type="button" data-ir="paola" hidden>Oficina de Paola Albán</button>
+      <button type="button" data-ir="helpers" hidden>Oficina de Helpers</button>
       <button type="button" data-ir="entregaInd">Entrega de videos (Indisutex)</button>
       <button type="button" id="bSalirEmpresa" class="soloEmpresa">Salir de mi empresa</button>
       <button type="button" id="bBuscas">¿Qué buscas?</button>
@@ -572,7 +574,7 @@
 
 <div id="privAcceso" class="visor" hidden>
   <form id="privForm" class="caja" autocomplete="off">
-    <h2>Piso 6 · Oficina privada</h2>
+    <h2 id="privTitulo">Piso 6 · Oficina privada</h2>
     <p>Escribe el código de acceso de esta oficina.</p>
     <input id="privCodigo" type="password" placeholder="Código de acceso" autocomplete="off" aria-label="Código de acceso">
     <p id="privError" class="error" hidden>Código incorrecto. Revísalo.</p>
@@ -595,6 +597,8 @@
 <div id="ascensor" class="ascensor" hidden role="dialog" aria-label="Ascensor">
   <p class="cargo">Ascensor</p>
   <h2>¿A qué piso vas?</h2>
+  <button type="button" data-piso="7"><b>8</b><span>🔒 Oficina privada · con código</span></button>
+  <button type="button" data-piso="6"><b>7</b><span>🔒 Oficina privada · con código</span></button>
   <button type="button" data-piso="5"><b>6</b><span>🔒 Oficina privada · con código</span></button>
   <button type="button" data-piso="4"><b>5</b><span>Oro y Piel · oficina de la empresa</span></button>
   <button type="button" data-piso="3"><b>4</b><span>Indisutex · confección y marcas de pijamas</span></button>
@@ -694,4 +698,4 @@
 </div>
 
 <script>window.__OFICINA_BASE__ = ''; window.__OFICINA_FBX_JSON__ = true;</script>
-<script type="module" src="oficina.js?v=4f0efb1a"></script>
+<script type="module" src="oficina.js?v=643381ee"></script>
